@@ -82,6 +82,12 @@ footer{display:block;color:var(--mut);font-size:13px;padding:30px 0 50px}
 .toc a{flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card)}
 .toc a:hover{border-color:var(--br);color:var(--br)}
 .theory{padding:6px 0 30px}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--br));border-radius:var(--r);padding:16px 18px 10px;margin:22px 0 14px;box-shadow:var(--sh)}
+.tldr h4{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.tldr ul{margin:0;padding-left:20px}.tldr li{margin:7px 0;line-height:1.55}
+.more{margin:0 0 10px}.more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:1px dashed var(--line);border-radius:12px;font-weight:700;color:var(--br);background:var(--soft)}
+.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:6px}.more>summary .cl{display:none}.more[open]>summary .op{display:none}.more[open]>summary .cl{display:inline}
+.sumall .tldr{margin:16px 0}.sumall .tldr h4 a{color:inherit}
 .theory h3{font-size:22px;margin:34px 0 10px;line-height:1.25;letter-spacing:-.01em;padding-top:18px;border-top:1px solid var(--line)}
 .theory h3:first-of-type{border-top:0;padding-top:0}
 .theory h4{font-size:17px;margin:20px 0 6px}
@@ -205,7 +211,13 @@ textarea.inp{min-height:110px;resize:vertical}
 <div class="bar"><div class="wrap"><a class="logo" href="./" style="text-decoration:none;color:inherit"><span class="mark">P5</span><span>Ngữ pháp Part 5</span></a><span class="sp"></span><a class="btn pri" href="./#b3">Luyện tập</a></div></div>
 <section class="lhead" style="--c:#7c3aed"><div class="wrap narrow"><nav class="crumb"><a href="./" style="color:inherit">Lộ trình</a> / Bài 3</nav>
 <div class="lh"><span class="tile" style="--c:#7c3aed"><small>Bài 3</small>N</span><h1>Danh từ</h1></div><p>Vị trí, cụm danh từ, số ít/số nhiều, hậu tố</p></div></section>
-<main class="wrap narrow"><article class="theory">
+<main class="wrap narrow"><div class="tldr" style="--c:#7c3aed"><h4>⚡ Tóm tắt nhanh</h4><ul>
+<li><b>Chọn danh từ khi:</b> sau a/an/the/my/this/some · sau tính từ · sau giới từ · trước "of" · đầu câu trước động từ.</li>
+<li><b>Đuôi danh từ:</b> -tion, -sion, -ment, -ance, -ence, -ness, -ity, -ship, -al (approval, arrival).</li>
+<li><b>Danh từ chỉ người:</b> -er, -or, -ee, -ant, -ist (employee, attendee). Đếm được số ít → phải có a/an/the.</li>
+<li><b>Không đếm được</b> (advice, information, equipment, news): không a/an, không thêm s, động từ số ít.</li>
+<li><b>Cụm danh từ:</b> danh từ chính đứng cuối, động từ chia theo nó.</li>
+</ul></div><details class="more"><summary><span class="op">Xem giải thích chi tiết ▾</span><span class="cl">Thu gọn ▴</span></summary><article class="theory">
 <h3>1. Khái niệm</h3>
 <p>Danh từ là từ gọi tên <b>người</b> (doctor, teacher, student), <b>con vật, đồ vật</b> (dog, cat, table, pen), <b>khái niệm trừu tượng</b> (success, happiness), <b>hiện tượng</b> (flood, pollution).</p>
 <h3>2. Vị trí của danh từ trong câu</h3>
@@ -242,7 +254,7 @@ textarea.inp{min-height:110px;resize:vertical}
 <tr><td>-er / -or / -ee / -ant / -ist</td><td>worker, driver, visitor, employee, attendee, assistant, scientist (chỉ người)</td></tr>
 <tr><td>-ship / -hood / -ism / -al</td><td>relationship, childhood, tourism, approval, arrival, proposal</td></tr></tbody></table>
 <p class="tip">Mẹo Part 5: chỗ trống đứng <b>sau a/an/the, tính từ sở hữu, tính từ, giới từ</b> hoặc <b>trước "of"</b> → gần như chắc chắn là danh từ. Cẩn thận phân biệt danh từ chỉ người (employee, attendee) với danh từ chỉ vật/việc (employment, attendance) bằng nghĩa và mạo từ (danh từ người đếm được số ít cần a/an).</p>
-</article>
+</article></details>
 <div class="set" style="margin:10px 0 24px"><div class="info"><b>Luyện ngay 92 câu của phần này</b><span class="chip">Chấm tự động, có dấu hiệu và lý do, lưu câu sai để ôn</span></div><a class="btn pri" href="./#b3">Làm bài tập →</a></div>
 <nav class="sets" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-top:0"><a class="set" href="bai-2.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">← Phần trước</small><b>Phân tích câu</b></div></a><a class="set" href="bai-4.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">Phần tiếp theo →</small><b>Tính từ</b></div></a></nav>
 <footer>Ngữ pháp TOEIC Part 5 · Học miễn phí · <a href="./">Về trang chủ</a></footer></main></body></html>

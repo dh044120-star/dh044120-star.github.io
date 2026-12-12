@@ -82,6 +82,12 @@ footer{display:block;color:var(--mut);font-size:13px;padding:30px 0 50px}
 .toc a{flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card)}
 .toc a:hover{border-color:var(--br);color:var(--br)}
 .theory{padding:6px 0 30px}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--br));border-radius:var(--r);padding:16px 18px 10px;margin:22px 0 14px;box-shadow:var(--sh)}
+.tldr h4{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.tldr ul{margin:0;padding-left:20px}.tldr li{margin:7px 0;line-height:1.55}
+.more{margin:0 0 10px}.more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:1px dashed var(--line);border-radius:12px;font-weight:700;color:var(--br);background:var(--soft)}
+.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:6px}.more>summary .cl{display:none}.more[open]>summary .op{display:none}.more[open]>summary .cl{display:inline}
+.sumall .tldr{margin:16px 0}.sumall .tldr h4 a{color:inherit}
 .theory h3{font-size:22px;margin:34px 0 10px;line-height:1.25;letter-spacing:-.01em;padding-top:18px;border-top:1px solid var(--line)}
 .theory h3:first-of-type{border-top:0;padding-top:0}
 .theory h4{font-size:17px;margin:20px 0 6px}
@@ -205,7 +211,14 @@ textarea.inp{min-height:110px;resize:vertical}
 <div class="bar"><div class="wrap"><a class="logo" href="./" style="text-decoration:none;color:inherit"><span class="mark">P5</span><span>Ngữ pháp Part 5</span></a><span class="sp"></span><a class="btn pri" href="./#meo">Luyện tập</a></div></div>
 <section class="lhead" style="--c:#e0a100"><div class="wrap narrow"><nav class="crumb"><a href="./" style="color:inherit">Lộ trình</a> / Khoanh nhanh</nav>
 <div class="lh"><span class="tile" style="--c:#e0a100"><small>Bắt đầu</small>Mẹo</span><h1>Khoanh nhanh Part 5 bằng dấu hiệu</h1></div><p>Không cần dịch cả câu: nhìn đáp án, nhìn quanh chỗ trống, áp quy tắc</p></div></section>
-<main class="wrap narrow"><article class="theory">
+<main class="wrap narrow"><div class="tldr" style="--c:#e0a100"><h4>⚡ Tóm tắt nhanh</h4><ul>
+<li><b>3 bước:</b> nhìn 4 đáp án → nhìn 1–2 từ quanh chỗ trống → áp quy tắc. Chỉ dịch khi 4 đáp án khác nghĩa.</li>
+<li><b>Đáp án cùng gốc khác đuôi</b> (success / successful / successfully) → câu từ loại, nhìn vị trí.</li>
+<li><b>Đáp án khác thì / dạng</b> (submit / submitted / will submit) → tìm từ chỉ thời gian, xem có tân ngữ không.</li>
+<li><b>they / them / their / themselves</b> → câu đại từ, nhìn vị trí.</li>
+<li><b>although / despite…</b> → sau là S + V chọn liên từ, sau là danh từ chọn giới từ.</li>
+<li><b>4 từ khác nghĩa</b> → câu từ vựng: dịch cụm quanh chỗ trống, nhớ cả cụm (meet a deadline).</li>
+</ul></div><details class="more"><summary><span class="op">Xem giải thích chi tiết ▾</span><span class="cl">Thu gọn ▴</span></summary><article class="theory">
 <p>Đúng như bạn nghĩ: phần lớn câu ngữ pháp trong Part 5 <b>không cần dịch</b>. Chỉ cần nhìn đáp án và 1–2 từ quanh chỗ trống là khoanh được. Chỉ những câu từ vựng mới phải dịch.</p>
 <h3>Quy trình 3 bước (khoảng 10–20 giây mỗi câu)</h3>
 <div class="f"><b>Bước 1: Nhìn 4 đáp án trước</b> để biết câu hỏi thuộc dạng nào.<br><b>Bước 2: Nhìn 1–2 từ ngay trước và ngay sau chỗ trống</b> (đó chính là dấu hiệu).<br><b>Bước 3: Áp bảng "thấy gì → chọn gì"</b> bên dưới. Chỉ dịch khi đáp án là 4 từ khác nghĩa.</div>
@@ -287,7 +300,7 @@ textarea.inp{min-height:110px;resize:vertical}
 <h3>Khi nào phải dịch, và dịch thế nào cho nhanh</h3>
 <p>Phải dịch khi 4 đáp án <b>cùng từ loại nhưng khác nghĩa</b> (reserve / deliver / attend / approve), hoặc còn 2 liên từ cùng loại (although hay because). Đừng dịch cả câu: chỉ dịch <b>cụm quanh chỗ trống</b> và tìm từ đi kèm quen thuộc (collocation), ví dụ <i>meet a deadline, make a reservation, place an order, attend a meeting, submit a report</i>. Mỗi lần gặp câu từ vựng, hãy ghi lại cả cụm thay vì từ đơn.</p>
 <p class="tip">Luyện theo thứ tự: làm 3 bài luyện bên tab "Bài tập" của phần này để quen mắt với dấu hiệu, rồi mới làm bài tập trong từng bài. Khi xem giải thích, phần đầu luôn nói dấu hiệu là gì.</p>
-</article>
+</article></details>
 <div class="set" style="margin:10px 0 24px"><div class="info"><b>Luyện ngay 53 câu của phần này</b><span class="chip">Chấm tự động, có dấu hiệu và lý do, lưu câu sai để ôn</span></div><a class="btn pri" href="./#meo">Làm bài tập →</a></div>
 <nav class="sets" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-top:0"><a class="set" href="bai-1.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">Phần tiếp theo →</small><b>Hệ thống 12 thì</b></div></a></nav>
 <footer>Ngữ pháp TOEIC Part 5 · Học miễn phí · <a href="./">Về trang chủ</a></footer></main></body></html>

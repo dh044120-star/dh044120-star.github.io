@@ -82,6 +82,12 @@ footer{display:block;color:var(--mut);font-size:13px;padding:30px 0 50px}
 .toc a{flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card)}
 .toc a:hover{border-color:var(--br);color:var(--br)}
 .theory{padding:6px 0 30px}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--br));border-radius:var(--r);padding:16px 18px 10px;margin:22px 0 14px;box-shadow:var(--sh)}
+.tldr h4{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.tldr ul{margin:0;padding-left:20px}.tldr li{margin:7px 0;line-height:1.55}
+.more{margin:0 0 10px}.more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:1px dashed var(--line);border-radius:12px;font-weight:700;color:var(--br);background:var(--soft)}
+.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:6px}.more>summary .cl{display:none}.more[open]>summary .op{display:none}.more[open]>summary .cl{display:inline}
+.sumall .tldr{margin:16px 0}.sumall .tldr h4 a{color:inherit}
 .theory h3{font-size:22px;margin:34px 0 10px;line-height:1.25;letter-spacing:-.01em;padding-top:18px;border-top:1px solid var(--line)}
 .theory h3:first-of-type{border-top:0;padding-top:0}
 .theory h4{font-size:17px;margin:20px 0 6px}
@@ -205,7 +211,13 @@ textarea.inp{min-height:110px;resize:vertical}
 <div class="bar"><div class="wrap"><a class="logo" href="./" style="text-decoration:none;color:inherit"><span class="mark">P5</span><span>Ngữ pháp Part 5</span></a><span class="sp"></span><a class="btn pri" href="./#b6">Luyện tập</a></div></div>
 <section class="lhead" style="--c:#059669"><div class="wrap narrow"><nav class="crumb"><a href="./" style="color:inherit">Lộ trình</a> / Bài 6</nav>
 <div class="lh"><span class="tile" style="--c:#059669"><small>Bài 6</small>and</span><h1>Liên từ</h1></div><p>25 liên từ phổ biến, liên từ vs giới từ</p></div></section>
-<main class="wrap narrow"><article class="theory">
+<main class="wrap narrow"><div class="tldr" style="--c:#059669"><h4>⚡ Tóm tắt nhanh</h4><ul>
+<li><b>Sau chỗ trống là S + V</b> → liên từ: although, because, while, if, unless, so that.</li>
+<li><b>Sau chỗ trống là danh từ / V-ing</b> → giới từ: despite, because of, due to, during, instead of.</li>
+<li><b>Cặp đi với nhau:</b> both…and · either…or · neither…nor · not only…but also · whether…or.</li>
+<li><b>unless</b> = if…not · <b>so that</b> + mệnh đề, <b>in order to</b> + Vo · <b>therefore</b> đứng sau dấu chấm/chấm phẩy.</li>
+<li>Loại theo ngữ pháp trước, còn 2 đáp án cùng loại mới xét nghĩa.</li>
+</ul></div><details class="more"><summary><span class="op">Xem giải thích chi tiết ▾</span><span class="cl">Thu gọn ▴</span></summary><article class="theory">
 <h3>1. Khái niệm</h3>
 <p>Liên từ là từ dùng để <b>nối</b> các từ, cụm từ hoặc mệnh đề với nhau. Mỗi khi câu có thêm một mệnh đề (thêm S + V chia thì), cần một liên từ để nối.</p>
 <div class="grid4"><div><b>Liên từ kết hợp</b><small>and, but, or, so, yet, nor: nối 2 thành phần ngang hàng</small></div><div><b>Liên từ tương quan</b><small>đi theo cặp: both…and, either…or</small></div><div><b>Liên từ phụ thuộc</b><small>because, although, if, when… mở đầu mệnh đề phụ</small></div></div>
@@ -247,7 +259,7 @@ textarea.inp{min-height:110px;resize:vertical}
 <tr><td>Để</td><td>so that, in order that</td><td>in order to / so as to + Vo</td></tr></tbody></table>
 <p><i>He got the job <b>in spite of</b> his prison record. (= despite) / I will try to make friends <b>instead of</b> enemies. / <b>Instead</b>, I called the number on the announcement.</i> (Instead đứng một mình là trạng từ.)</p>
 <p class="tip">Mẹo Part 5: nhìn phía sau chỗ trống. Có S + V → chọn liên từ. Chỉ có danh từ/V-ing → chọn giới từ. Rồi mới xét nghĩa.</p>
-</article>
+</article></details>
 <div class="set" style="margin:10px 0 24px"><div class="info"><b>Luyện ngay 27 câu của phần này</b><span class="chip">Chấm tự động, có dấu hiệu và lý do, lưu câu sai để ôn</span></div><a class="btn pri" href="./#b6">Làm bài tập →</a></div>
 <nav class="sets" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-top:0"><a class="set" href="bai-5.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">← Phần trước</small><b>Trạng từ</b></div></a><a class="set" href="bai-7.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">Phần tiếp theo →</small><b>Mệnh đề quan hệ</b></div></a></nav>
 <footer>Ngữ pháp TOEIC Part 5 · Học miễn phí · <a href="./">Về trang chủ</a></footer></main></body></html>

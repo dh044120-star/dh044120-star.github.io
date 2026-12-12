@@ -82,6 +82,12 @@ footer{display:block;color:var(--mut);font-size:13px;padding:30px 0 50px}
 .toc a{flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card)}
 .toc a:hover{border-color:var(--br);color:var(--br)}
 .theory{padding:6px 0 30px}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--br));border-radius:var(--r);padding:16px 18px 10px;margin:22px 0 14px;box-shadow:var(--sh)}
+.tldr h4{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.tldr ul{margin:0;padding-left:20px}.tldr li{margin:7px 0;line-height:1.55}
+.more{margin:0 0 10px}.more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:1px dashed var(--line);border-radius:12px;font-weight:700;color:var(--br);background:var(--soft)}
+.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:6px}.more>summary .cl{display:none}.more[open]>summary .op{display:none}.more[open]>summary .cl{display:inline}
+.sumall .tldr{margin:16px 0}.sumall .tldr h4 a{color:inherit}
 .theory h3{font-size:22px;margin:34px 0 10px;line-height:1.25;letter-spacing:-.01em;padding-top:18px;border-top:1px solid var(--line)}
 .theory h3:first-of-type{border-top:0;padding-top:0}
 .theory h4{font-size:17px;margin:20px 0 6px}
@@ -205,7 +211,13 @@ textarea.inp{min-height:110px;resize:vertical}
 <div class="bar"><div class="wrap"><a class="logo" href="./" style="text-decoration:none;color:inherit"><span class="mark">P5</span><span>Ngữ pháp Part 5</span></a><span class="sp"></span><a class="btn pri" href="./#b10">Luyện tập</a></div></div>
 <section class="lhead" style="--c:#9333ea"><div class="wrap narrow"><nav class="crumb"><a href="./" style="color:inherit">Lộ trình</a> / Bài 10</nav>
 <div class="lh"><span class="tile" style="--c:#9333ea"><small>Bài 10</small>If</span><h1>Câu điều kiện</h1></div><p>Loại 0, 1, 2, 3, hỗn hợp, unless, đảo ngữ</p></div></section>
-<main class="wrap narrow"><article class="theory">
+<main class="wrap narrow"><div class="tldr" style="--c:#9333ea"><h4>⚡ Tóm tắt nhanh</h4><ul>
+<li><b>Vế kia có will</b> → If + hiện tại đơn (loại 1).</li>
+<li><b>Vế kia có would + Vo</b> → If + V2 / were (loại 2).</li>
+<li><b>Vế kia có would have + V3</b> → If + had V3 (loại 3).</li>
+<li><b>Đảo ngữ:</b> Should + S + Vo (loại 1) · Were + S (loại 2) · Had + S + V3 (loại 3).</li>
+<li><b>unless</b> = if…not · provided / as long as = miễn là.</li>
+</ul></div><details class="more"><summary><span class="op">Xem giải thích chi tiết ▾</span><span class="cl">Thu gọn ▴</span></summary><article class="theory">
 <h3>1. Khái niệm</h3>
 <p><i>I will finish the project <b>if I have time</b>. = <b>If I have time</b>, I will finish the project.</i></p>
 <p>Câu điều kiện gồm 2 mệnh đề: <b>mệnh đề If</b> (nêu điều kiện) và <b>mệnh đề chính</b> (nêu kết quả). Hai mệnh đề đổi chỗ được; khi mệnh đề If đứng đầu thì có <b>dấu phẩy</b>.</p>
@@ -233,7 +245,7 @@ textarea.inp{min-height:110px;resize:vertical}
 <tr><td>Loại 2</td><td><b>Were</b> + S + to Vo / N, …<br><i>Were I you, I would accept the offer.</i></td></tr>
 <tr><td>Loại 3</td><td><b>Had</b> + S + V3, …<br><i>Had we known, we would have come earlier.</i></td></tr></tbody></table>
 <p class="tip">Mẹo Part 5: nhìn động từ ở mệnh đề còn lại để biết loại. "will" → loại 1 (vế if dùng hiện tại đơn). "would + Vo" → loại 2 (vế if dùng V2/were). "would have + V3" → loại 3 (vế if dùng had V3). Đầu câu không có if mà là ___ + you + Vo → <b>Should</b>.</p>
-</article>
+</article></details>
 <div class="set" style="margin:10px 0 24px"><div class="info"><b>Luyện ngay 25 câu của phần này</b><span class="chip">Chấm tự động, có dấu hiệu và lý do, lưu câu sai để ôn</span></div><a class="btn pri" href="./#b10">Làm bài tập →</a></div>
 <nav class="sets" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-top:0"><a class="set" href="bai-9.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">← Phần trước</small><b>Câu so sánh</b></div></a><a class="set" href="bai-11.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">Phần tiếp theo →</small><b>Câu bị động</b></div></a></nav>
 <footer>Ngữ pháp TOEIC Part 5 · Học miễn phí · <a href="./">Về trang chủ</a></footer></main></body></html>

@@ -82,6 +82,12 @@ footer{display:block;color:var(--mut);font-size:13px;padding:30px 0 50px}
 .toc a{flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card)}
 .toc a:hover{border-color:var(--br);color:var(--br)}
 .theory{padding:6px 0 30px}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--br));border-radius:var(--r);padding:16px 18px 10px;margin:22px 0 14px;box-shadow:var(--sh)}
+.tldr h4{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.tldr ul{margin:0;padding-left:20px}.tldr li{margin:7px 0;line-height:1.55}
+.more{margin:0 0 10px}.more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:1px dashed var(--line);border-radius:12px;font-weight:700;color:var(--br);background:var(--soft)}
+.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:6px}.more>summary .cl{display:none}.more[open]>summary .op{display:none}.more[open]>summary .cl{display:inline}
+.sumall .tldr{margin:16px 0}.sumall .tldr h4 a{color:inherit}
 .theory h3{font-size:22px;margin:34px 0 10px;line-height:1.25;letter-spacing:-.01em;padding-top:18px;border-top:1px solid var(--line)}
 .theory h3:first-of-type{border-top:0;padding-top:0}
 .theory h4{font-size:17px;margin:20px 0 6px}
@@ -205,7 +211,12 @@ textarea.inp{min-height:110px;resize:vertical}
 <div class="bar"><div class="wrap"><a class="logo" href="./" style="text-decoration:none;color:inherit"><span class="mark">P5</span><span>Ngữ pháp Part 5</span></a><span class="sp"></span><a class="btn pri" href="./#b5">Luyện tập</a></div></div>
 <section class="lhead" style="--c:#ea580c"><div class="wrap narrow"><nav class="crumb"><a href="./" style="color:inherit">Lộ trình</a> / Bài 5</nav>
 <div class="lh"><span class="tile" style="--c:#ea580c"><small>Bài 5</small>Adv</span><h1>Trạng từ</h1></div><p>Vị trí, adj hay adv, trạng từ đặc biệt</p></div></section>
-<main class="wrap narrow"><article class="theory">
+<main class="wrap narrow"><div class="tldr" style="--c:#ea580c"><h4>⚡ Tóm tắt nhanh</h4><ul>
+<li><b>Trạng từ = tính từ + ly</b> (careful → carefully, easy → easily).</li>
+<li><b>Chọn trạng từ khi:</b> be + ___ + V3/Ving · have + ___ + V3 · ___ + tính từ · S + ___ + V · câu đủ S + V + O, ___ ở cuối.</li>
+<li><b>Trước danh từ → tính từ</b>, không phải trạng từ.</li>
+<li><b>Đặc biệt:</b> fast, hard, late giữ nguyên · good → well · hardly = hầu như không · lately = gần đây · highly = rất.</li>
+</ul></div><details class="more"><summary><span class="op">Xem giải thích chi tiết ▾</span><span class="cl">Thu gọn ▴</span></summary><article class="theory">
 <h3>1. Khái niệm</h3>
 <p>Trạng từ là từ <b>bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu</b>, cho biết hành động diễn ra như thế nào, mức độ ra sao, khi nào, ở đâu.</p>
 <h3>2. Dấu hiệu nhận biết trạng từ</h3>
@@ -230,7 +241,7 @@ textarea.inp{min-height:110px;resize:vertical}
 <tr><td>early, high, long, daily</td><td>giữ nguyên</td><td>highly = rất, cao độ (highly recommended)</td></tr></tbody></table>
 <div class="f">Tính từ bổ nghĩa cho <b>danh từ</b> (người/vật). Trạng từ bổ nghĩa cho <b>động từ, tính từ, trạng từ, cả câu</b>.</div>
 <p class="tip">Mẹo Part 5: chỗ trống nằm giữa <b>be + ___ + V3/Ving</b>, giữa <b>have + ___ + V3</b>, đứng <b>trước tính từ</b>, <b>trước động từ</b>, hoặc <b>cuối câu sau tân ngữ</b> → chọn trạng từ (-ly). Chỗ trống đứng trước danh từ → tính từ.</p>
-</article>
+</article></details>
 <div class="set" style="margin:10px 0 24px"><div class="info"><b>Luyện ngay 30 câu của phần này</b><span class="chip">Chấm tự động, có dấu hiệu và lý do, lưu câu sai để ôn</span></div><a class="btn pri" href="./#b5">Làm bài tập →</a></div>
 <nav class="sets" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-top:0"><a class="set" href="bai-4.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">← Phần trước</small><b>Tính từ</b></div></a><a class="set" href="bai-6.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">Phần tiếp theo →</small><b>Liên từ</b></div></a></nav>
 <footer>Ngữ pháp TOEIC Part 5 · Học miễn phí · <a href="./">Về trang chủ</a></footer></main></body></html>

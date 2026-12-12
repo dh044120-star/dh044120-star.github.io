@@ -82,6 +82,12 @@ footer{display:block;color:var(--mut);font-size:13px;padding:30px 0 50px}
 .toc a{flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card)}
 .toc a:hover{border-color:var(--br);color:var(--br)}
 .theory{padding:6px 0 30px}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--br));border-radius:var(--r);padding:16px 18px 10px;margin:22px 0 14px;box-shadow:var(--sh)}
+.tldr h4{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.tldr ul{margin:0;padding-left:20px}.tldr li{margin:7px 0;line-height:1.55}
+.more{margin:0 0 10px}.more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:1px dashed var(--line);border-radius:12px;font-weight:700;color:var(--br);background:var(--soft)}
+.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:6px}.more>summary .cl{display:none}.more[open]>summary .op{display:none}.more[open]>summary .cl{display:inline}
+.sumall .tldr{margin:16px 0}.sumall .tldr h4 a{color:inherit}
 .theory h3{font-size:22px;margin:34px 0 10px;line-height:1.25;letter-spacing:-.01em;padding-top:18px;border-top:1px solid var(--line)}
 .theory h3:first-of-type{border-top:0;padding-top:0}
 .theory h4{font-size:17px;margin:20px 0 6px}
@@ -205,7 +211,13 @@ textarea.inp{min-height:110px;resize:vertical}
 <div class="bar"><div class="wrap"><a class="logo" href="./" style="text-decoration:none;color:inherit"><span class="mark">P5</span><span>Ngữ pháp Part 5</span></a><span class="sp"></span><a class="btn pri" href="./#b2">Luyện tập</a></div></div>
 <section class="lhead" style="--c:#0891b2"><div class="wrap narrow"><nav class="crumb"><a href="./" style="color:inherit">Lộ trình</a> / Bài 2</nav>
 <div class="lh"><span class="tile" style="--c:#0891b2"><small>Bài 2</small>S·V·O</span><h1>Phân tích câu</h1></div><p>Chủ ngữ, động từ, tân ngữ, thông tin nền</p></div></section>
-<main class="wrap narrow"><article class="theory">
+<main class="wrap narrow"><div class="tldr" style="--c:#0891b2"><h4>⚡ Tóm tắt nhanh</h4><ul>
+<li><b>Câu = S + V + (O) + thông tin nền.</b> Thông tin nền bỏ đi câu vẫn đúng.</li>
+<li><b>Mỗi mệnh đề chỉ 1 động từ chia thì.</b> Số động từ chia thì = số liên từ + 1.</li>
+<li>Câu đã đủ động từ chia thì → chỗ trống <b>không</b> thể là động từ chia thì.</li>
+<li><b>Đại từ:</b> ___ + V → they/he · V/giới từ + ___ → them/him · ___ + danh từ → their/his · đứng một mình → theirs · by + ___ → themselves.</li>
+<li>V-ing làm chủ ngữ → động từ chia số ít.</li>
+</ul></div><details class="more"><summary><span class="op">Xem giải thích chi tiết ▾</span><span class="cl">Thu gọn ▴</span></summary><article class="theory">
 <h3>1. Cấu trúc cơ bản của một mệnh đề</h3>
 <p><i><u>Peter</u> <u>studies</u> <u>English</u> <u>on the internet / at home / on the weekends</u>.</i></p>
 <div class="f">Chủ ngữ (S) + Động từ (V) + Tân ngữ (O) + Thông tin nền</div>
@@ -244,7 +256,7 @@ textarea.inp{min-height:110px;resize:vertical}
 <tr><td>Đo lường, số lượng</td><td>by (increase by 10%), of, about, around, approximately, over, up to</td></tr>
 <tr><td>Sự tương tự</td><td>like, as, unlike</td></tr>
 <tr><td>Sự liên hệ</td><td>about, regarding, concerning, with regard to, in terms of</td></tr></tbody></table>
-</article>
+</article></details>
 <div class="set" style="margin:10px 0 24px"><div class="info"><b>Luyện ngay 35 câu của phần này</b><span class="chip">Chấm tự động, có dấu hiệu và lý do, lưu câu sai để ôn</span></div><a class="btn pri" href="./#b2">Làm bài tập →</a></div>
 <nav class="sets" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding-top:0"><a class="set" href="bai-1.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">← Phần trước</small><b>Hệ thống 12 thì</b></div></a><a class="set" href="bai-3.html" style="text-decoration:none;color:inherit"><div class="info"><small class="crumb">Phần tiếp theo →</small><b>Danh từ</b></div></a></nav>
 <footer>Ngữ pháp TOEIC Part 5 · Học miễn phí · <a href="./">Về trang chủ</a></footer></main></body></html>
